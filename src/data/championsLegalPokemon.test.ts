@@ -32,6 +32,12 @@ const REGULATION_MB_ADDITIONS = [
   "Gholdengo",
 ] as const;
 
+const REGULATION_MD_ADDITIONS = [
+  "Porygon-Z", "Grumpig", "Flygon", "Zangoose", "Seviper", "Kecleon", "Regirock", "Regice", "Registeel",
+  "Latias", "Latios", "Heatran", "Regigigas", "Cryogonal", "Cobalion", "Terrakion", "Virizion", "Regieleki",
+  "Regidrago", "Dondozo", "Tatsugiri", "Flamigo", "Grafaiai",
+] as const;
+
 const REGULATION_MB_MEGA_FORM_IDS = [
   "sceptilemega",
   "blazikenmega",
@@ -50,8 +56,8 @@ const REGULATION_MB_MEGA_FORM_IDS = [
 ] as const;
 
 describe("Pokemon Champions legal species", () => {
-  it("uses Regulation M-C as the active regulation", () => {
-    expect(POKEMON_CHAMPIONS_ACTIVE_REGULATION).toBe("Regulation M-C");
+  it("uses Regulation M-D as the active regulation", () => {
+    expect(POKEMON_CHAMPIONS_ACTIVE_REGULATION).toBe("Regulation M-D");
   });
 
   it("includes every Regulation M-B addition", () => {
@@ -66,7 +72,14 @@ describe("Pokemon Champions legal species", () => {
     // include Watchog (#505); neither lists Patrat (#504).
     expect(POKEMON_CHAMPIONS_LEGAL_SPECIES_KEY_SET.has("watchog")).toBe(true);
     expect(POKEMON_CHAMPIONS_LEGAL_SPECIES_KEY_SET.has("patrat")).toBe(false);
-    expect(POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES).toHaveLength(231);
+  });
+
+  it("adds the 23 new Regulation M-D species (Greninja-Bond is a Greninja form)", () => {
+    // smogon/pokemon-showdown fa76963dc, data/mods/champions/formats-data.ts.
+    for (const speciesName of REGULATION_MD_ADDITIONS) {
+      expect(POKEMON_CHAMPIONS_LEGAL_SPECIES_KEY_SET.has(normalizePokemonNameKey(speciesName))).toBe(true);
+    }
+    expect(POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES).toHaveLength(231 + REGULATION_MD_ADDITIONS.length);
   });
 
   it("keeps the legal base-species list deduplicated", () => {
