@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22T01:06:21.470Z",
-  "regulation": "Regulation M-C",
+  "generated_at": "2026-12-02T13:00:23.789Z",
+  "regulation": "Regulation M-D",
   "source": "Pokemon Champions meta presets with legal-learnset fallbacks",
   "reconciliation": "Observed snapshot fields override assumptions on every calculation.",
-  "profile_count": 421,
+  "profile_count": 452,
   "profiles": [
     {
       "species_id": "abomasnow",
@@ -3110,6 +3110,43 @@
       ]
     },
     {
+      "species_id": "cobalion",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "justified",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "steelbeam",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "closecombat",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "superpower",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "cofagrigus",
       "source": "meta_preset",
       "current_item_id": "lumberry",
@@ -3321,6 +3358,43 @@
         },
         {
           "move_id": "superpower",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "cryogonal",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "levitate",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "selfdestruct",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "blizzard",
           "current_pp": 8,
           "max_pp": 8
         },
@@ -3572,6 +3646,43 @@
           "move_id": "transform",
           "current_pp": 12,
           "max_pp": 12
+        }
+      ]
+    },
+    {
+      "species_id": "dondozo",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "unaware",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "wavecrash",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "surf",
+          "current_pp": 16,
+          "max_pp": 16
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
         }
       ]
     },
@@ -4427,6 +4538,43 @@
       ]
     },
     {
+      "species_id": "flamigo",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "scrappy",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "skyattack",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "bravebird",
+          "current_pp": 16,
+          "max_pp": 16
+        },
+        {
+          "move_id": "closecombat",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "flapple",
       "source": "meta_preset",
       "current_item_id": "choicescarf",
@@ -4682,6 +4830,43 @@
           "move_id": "skillswap",
           "current_pp": 12,
           "max_pp": 12
+        }
+      ]
+    },
+    {
+      "species_id": "flygon",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "levitate",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "earthquake",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
         }
       ]
     },
@@ -5981,6 +6166,43 @@
       ]
     },
     {
+      "species_id": "grafaiai",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "unburden",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "gigaimpact",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "doubleedge",
+          "current_pp": 16,
+          "max_pp": 16
+        },
+        {
+          "move_id": "gunkshot",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "grapploct",
       "source": "curated_regulation_m_c",
       "current_item_id": "sitrusberry",
@@ -6240,6 +6462,43 @@
       ]
     },
     {
+      "species_id": "grumpig",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "thickfat",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "futuresight",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "dreameater",
+          "current_pp": 16,
+          "max_pp": 16
+        },
+        {
+          "move_id": "psychic",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "gyarados",
       "source": "meta_preset",
       "current_item_id": "lumberry",
@@ -6453,6 +6712,80 @@
           "move_id": "highjumpkick",
           "current_pp": 12,
           "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "heatran",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "flashfire",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "eruption",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "steelbeam",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "heatranmega",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "flashfire",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "eruption",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "steelbeam",
+          "current_pp": 8,
+          "max_pp": 8
         },
         {
           "move_id": "protect",
@@ -7091,6 +7424,43 @@
       ]
     },
     {
+      "species_id": "kecleon",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "colorchange",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "lastresort",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "doubleedge",
+          "current_pp": 16,
+          "max_pp": 16
+        },
+        {
+          "move_id": "megakick",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "kingambit",
       "source": "meta_preset",
       "current_item_id": "none",
@@ -7309,6 +7679,154 @@
           "move_id": "knockoff",
           "current_pp": 20,
           "max_pp": 20
+        }
+      ]
+    },
+    {
+      "species_id": "latias",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "levitate",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "futuresight",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "latiasmega",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "levitate",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "futuresight",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "latios",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "levitate",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "futuresight",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "latiosmega",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "levitate",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "futuresight",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
         }
       ]
     },
@@ -10458,6 +10976,43 @@
       ]
     },
     {
+      "species_id": "porygonz",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "adaptability",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "gigaimpact",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "hyperbeam",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "lastresort",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "primarina",
       "source": "meta_preset",
       "current_item_id": "mysticwater",
@@ -10861,6 +11416,228 @@
           "move_id": "rockslide",
           "current_pp": 12,
           "max_pp": 12
+        }
+      ]
+    },
+    {
+      "species_id": "regice",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "clearbody",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "selfdestruct",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "blizzard",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "regidrago",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "dragonsmaw",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "dragonenergy",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "regieleki",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "transistor",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "selfdestruct",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "zapcannon",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "regigigas",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "slowstart",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "gigaimpact",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "hyperbeam",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "doubleedge",
+          "current_pp": 16,
+          "max_pp": 16
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "regirock",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "clearbody",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "selfdestruct",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "meteorbeam",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "registeel",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "clearbody",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "explosion",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "steelbeam",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "steelroller",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
         }
       ]
     },
@@ -12045,6 +12822,43 @@
           "move_id": "terablast",
           "current_pp": 12,
           "max_pp": 12
+        }
+      ]
+    },
+    {
+      "species_id": "seviper",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "shedskin",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "belch",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "gunkshot",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "sludgewave",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
         }
       ]
     },
@@ -13455,6 +14269,228 @@
       ]
     },
     {
+      "species_id": "tatsugiri",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "commander",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "tatsugiricurlymega",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "commander",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "tatsugiridroopy",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "commander",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "tatsugiridroopymega",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "commander",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "tatsugiristretchy",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "commander",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "tatsugiristretchymega",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "commander",
+      "nature_id": "modest",
+      "training_points": {
+        "hp": 32,
+        "attack": 0,
+        "defense": 0,
+        "special_attack": 32,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "dracometeor",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "outrage",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "hydropump",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
       "species_id": "tauros",
       "source": "meta_preset",
       "current_item_id": "whiteherb",
@@ -13592,6 +14628,43 @@
         },
         {
           "move_id": "gigaimpact",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "terrakion",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "justified",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "closecombat",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "superpower",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "focusblast",
           "current_pp": 8,
           "max_pp": 8
         },
@@ -14522,6 +15595,43 @@
         },
         {
           "move_id": "strengthsap",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "virizion",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "justified",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "leafstorm",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "solarblade",
+          "current_pp": 12,
+          "max_pp": 12
+        },
+        {
+          "move_id": "closecombat",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
           "current_pp": 8,
           "max_pp": 8
         }
@@ -15484,6 +16594,43 @@
         },
         {
           "move_id": "trickroom",
+          "current_pp": 8,
+          "max_pp": 8
+        }
+      ]
+    },
+    {
+      "species_id": "zangoose",
+      "source": "learnset_fallback",
+      "current_item_id": "none",
+      "current_ability_id": "immunity",
+      "nature_id": "adamant",
+      "training_points": {
+        "hp": 32,
+        "attack": 32,
+        "defense": 0,
+        "special_attack": 0,
+        "special_defense": 0,
+        "speed": 2
+      },
+      "moves": [
+        {
+          "move_id": "gigaimpact",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "hyperbeam",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "lastresort",
+          "current_pp": 8,
+          "max_pp": 8
+        },
+        {
+          "move_id": "protect",
           "current_pp": 8,
           "max_pp": 8
         }

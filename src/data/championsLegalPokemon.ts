@@ -1,8 +1,12 @@
-export const POKEMON_CHAMPIONS_ACTIVE_REGULATION = "Regulation M-C";
-export const POKEMON_CHAMPIONS_ACTIVE_REGULATION_WINDOW = "September 9, 2026 - December 2, 2026";
-export const POKEMON_CHAMPIONS_LEGAL_LIST_SOURCED_AT = "November 22, 2026";
+export const POKEMON_CHAMPIONS_ACTIVE_REGULATION = "Regulation M-D";
+export const POKEMON_CHAMPIONS_ACTIVE_REGULATION_WINDOW = "December 2, 2026 - March 3, 2027";
+export const POKEMON_CHAMPIONS_LEGAL_LIST_SOURCED_AT = "December 2, 2026";
 
-// Regulation M-A base roster plus the announced M-B and M-C additions.
+// Regulation M-A base roster plus the announced M-B, M-C and M-D additions.
+// M-D (game 1.3.0, 2 Dec 2026) adds 24 Pokemon: the 23 names below that were new
+// and Greninja with Battle Bond (Greninja was already listed). Source:
+// smogon/pokemon-showdown fa76963dc data/mods/champions/formats-data.ts and
+// pokemon.com "Regulation Set M-D is now live" (1 Dec 2026).
 export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Abomasnow",
   "Absol",
@@ -47,15 +51,18 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Cinderace",
   "Clawitzer",
   "Clefable",
+  "Cobalion",
   "Cofagrigus",
   "Conkeldurr",
   "Corviknight",
   "Crabominable",
+  "Cryogonal",
   "Decidueye",
   "Dedenne",
   "Delphox",
   "Diggersby",
   "Ditto",
+  "Dondozo",
   "Dragalge",
   "Dragapult",
   "Dragonite",
@@ -71,10 +78,12 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Farfetch\u2019d",
   "Farigiraf",
   "Feraligatr",
+  "Flamigo",
   "Flapple",
   "Flareon",
   "Floette",
   "Florges",
+  "Flygon",
   "Forretress",
   "Froslass",
   "Furfrou",
@@ -94,12 +103,15 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Golurk",
   "Goodra",
   "Gourgeist",
+  "Grafaiai",
   "Grapploct",
   "Greninja",
   "Grimmsnarl",
+  "Grumpig",
   "Gyarados",
   "Hatterene",
   "Hawlucha",
+  "Heatran",
   "Heliolisk",
   "Heracross",
   "Hippowdon",
@@ -113,11 +125,14 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Inteleon",
   "Jolteon",
   "Kangaskhan",
+  "Kecleon",
   "Kingambit",
   "Kleavor",
   "Klefki",
   "Kommo O",
   "Krookodile",
+  "Latias",
+  "Latios",
   "Leafeon",
   "Liepard",
   "Lopunny",
@@ -161,12 +176,19 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Pinsir",
   "Politoed",
   "Polteageist",
+  "Porygon-Z",
   "Primarina",
   "Pyroar",
   "Quaquaval",
   "Qwilfish",
   "Raichu",
   "Rampardos",
+  "Regice",
+  "Regidrago",
+  "Regieleki",
+  "Regigigas",
+  "Regirock",
+  "Registeel",
   "Reuniclus",
   "Rhyperior",
   "Rillaboom",
@@ -184,6 +206,7 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Scovillain",
   "Scrafty",
   "Serperior",
+  "Seviper",
   "Sharpedo",
   "Simipour",
   "Simisage",
@@ -207,7 +230,9 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Swampert",
   "Sylveon",
   "Talonflame",
+  "Tatsugiri",
   "Tauros",
+  "Terrakion",
   "Thievul",
   "Tinkaton",
   "Torkoal",
@@ -227,6 +252,7 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Venusaur",
   "Victreebel",
   "Vileplume",
+  "Virizion",
   "Vivillon",
   "Volcarona",
   // Serebii's Available Pokémon list has Watchog (#505); "Patrat" was a
@@ -236,6 +262,7 @@ export const POKEMON_CHAMPIONS_LEGAL_SPECIES_NAMES = [
   "Whimsicott",
   "Wigglytuff",
   "Wyrdeer",
+  "Zangoose",
   "Zoroark",
 ] as const;
 

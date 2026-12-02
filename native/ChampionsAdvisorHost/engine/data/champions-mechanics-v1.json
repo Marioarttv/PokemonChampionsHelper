@@ -7,8 +7,8 @@
     "simulatorPackage": "@pkmn/sim",
     "simulatorVersion": "0.10.11",
     "generation": 9,
-    "learnsetRegulation": "Regulation M-C",
-    "learnsetRegulationWindow": "September 9, 2026 - December 2, 2026",
+    "learnsetRegulation": "Regulation M-D",
+    "learnsetRegulationWindow": "December 2, 2026 - March 3, 2027",
     "championsCorrections": {
       "regulation": "https://www.serebii.net/pokemonchampions/rankedbattle/regulationm-c.shtml",
       "species": {
@@ -115,10 +115,10 @@
     "stabDenominator": 2
   },
   "counts": {
-    "species": 421,
+    "species": 452,
     "abilities": 311,
     "items": 580,
-    "moves": 703,
+    "moves": 713,
     "natures": 25,
     "types": 19
   },
@@ -5545,6 +5545,75 @@
       "weightKg": 80.4
     },
     {
+      "num": 326,
+      "id": "grumpig",
+      "name": "Grumpig",
+      "baseSpecies": "Grumpig",
+      "forme": null,
+      "types": [
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 45,
+        "def": 65,
+        "spa": 90,
+        "spd": 110,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 47,
+          "id": "thickfat",
+          "name": "Thick Fat"
+        },
+        {
+          "slot": "1",
+          "num": 20,
+          "id": "owntempo",
+          "name": "Own Tempo"
+        },
+        {
+          "slot": "H",
+          "num": 82,
+          "id": "gluttony",
+          "name": "Gluttony"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 71.5
+    },
+    {
+      "num": 330,
+      "id": "flygon",
+      "name": "Flygon",
+      "baseSpecies": "Flygon",
+      "forme": null,
+      "types": [
+        "Ground",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 80,
+        "spa": 80,
+        "spd": 80,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 26,
+          "id": "levitate",
+          "name": "Levitate"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 82
+    },
+    {
       "num": 334,
       "id": "altaria",
       "name": "Altaria",
@@ -5607,6 +5676,74 @@
       ],
       "heightM": null,
       "weightKg": 20.6
+    },
+    {
+      "num": 335,
+      "id": "zangoose",
+      "name": "Zangoose",
+      "baseSpecies": "Zangoose",
+      "forme": null,
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 73,
+        "atk": 115,
+        "def": 60,
+        "spa": 60,
+        "spd": 60,
+        "spe": 90
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 17,
+          "id": "immunity",
+          "name": "Immunity"
+        },
+        {
+          "slot": "H",
+          "num": 137,
+          "id": "toxicboost",
+          "name": "Toxic Boost"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 40.3
+    },
+    {
+      "num": 336,
+      "id": "seviper",
+      "name": "Seviper",
+      "baseSpecies": "Seviper",
+      "forme": null,
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 73,
+        "atk": 100,
+        "def": 60,
+        "spa": 100,
+        "spd": 60,
+        "spe": 65
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 61,
+          "id": "shedskin",
+          "name": "Shed Skin"
+        },
+        {
+          "slot": "H",
+          "num": 151,
+          "id": "infiltrator",
+          "name": "Infiltrator"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 52.5
     },
     {
       "num": 350,
@@ -5759,6 +5896,40 @@
       ],
       "heightM": null,
       "weightKg": 0.8
+    },
+    {
+      "num": 352,
+      "id": "kecleon",
+      "name": "Kecleon",
+      "baseSpecies": "Kecleon",
+      "forme": null,
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 90,
+        "def": 70,
+        "spa": 60,
+        "spd": 120,
+        "spe": 40
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 16,
+          "id": "colorchange",
+          "name": "Color Change"
+        },
+        {
+          "slot": "H",
+          "num": 168,
+          "id": "protean",
+          "name": "Protean"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 22
     },
     {
       "num": 354,
@@ -6177,6 +6348,224 @@
       ],
       "heightM": null,
       "weightKg": 942.9
+    },
+    {
+      "num": 377,
+      "id": "regirock",
+      "name": "Regirock",
+      "baseSpecies": "Regirock",
+      "forme": null,
+      "types": [
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 200,
+        "spa": 50,
+        "spd": 100,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 29,
+          "id": "clearbody",
+          "name": "Clear Body"
+        },
+        {
+          "slot": "H",
+          "num": 5,
+          "id": "sturdy",
+          "name": "Sturdy"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 230
+    },
+    {
+      "num": 378,
+      "id": "regice",
+      "name": "Regice",
+      "baseSpecies": "Regice",
+      "forme": null,
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 100,
+        "spa": 100,
+        "spd": 200,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 29,
+          "id": "clearbody",
+          "name": "Clear Body"
+        },
+        {
+          "slot": "H",
+          "num": 115,
+          "id": "icebody",
+          "name": "Ice Body"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 175
+    },
+    {
+      "num": 379,
+      "id": "registeel",
+      "name": "Registeel",
+      "baseSpecies": "Registeel",
+      "forme": null,
+      "types": [
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 75,
+        "def": 150,
+        "spa": 75,
+        "spd": 150,
+        "spe": 50
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 29,
+          "id": "clearbody",
+          "name": "Clear Body"
+        },
+        {
+          "slot": "H",
+          "num": 135,
+          "id": "lightmetal",
+          "name": "Light Metal"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 205
+    },
+    {
+      "num": 380,
+      "id": "latias",
+      "name": "Latias",
+      "baseSpecies": "Latias",
+      "forme": null,
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 80,
+        "def": 90,
+        "spa": 110,
+        "spd": 130,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 26,
+          "id": "levitate",
+          "name": "Levitate"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 40
+    },
+    {
+      "num": 380,
+      "id": "latiasmega",
+      "name": "Latias-Mega",
+      "baseSpecies": "Latias",
+      "forme": "Mega",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 120,
+        "spa": 140,
+        "spd": 150,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 26,
+          "id": "levitate",
+          "name": "Levitate"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 52
+    },
+    {
+      "num": 381,
+      "id": "latios",
+      "name": "Latios",
+      "baseSpecies": "Latios",
+      "forme": null,
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 90,
+        "def": 80,
+        "spa": 130,
+        "spd": 110,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 26,
+          "id": "levitate",
+          "name": "Levitate"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 60
+    },
+    {
+      "num": 381,
+      "id": "latiosmega",
+      "name": "Latios-Mega",
+      "baseSpecies": "Latios",
+      "forme": "Mega",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 130,
+        "def": 100,
+        "spa": 160,
+        "spd": 120,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 26,
+          "id": "levitate",
+          "name": "Levitate"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 70
     },
     {
       "num": 389,
@@ -7164,6 +7553,46 @@
       "weightKg": 291
     },
     {
+      "num": 474,
+      "id": "porygonz",
+      "name": "Porygon-Z",
+      "baseSpecies": "Porygon-Z",
+      "forme": null,
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 80,
+        "def": 70,
+        "spa": 135,
+        "spd": 75,
+        "spe": 90
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 91,
+          "id": "adaptability",
+          "name": "Adaptability"
+        },
+        {
+          "slot": "1",
+          "num": 88,
+          "id": "download",
+          "name": "Download"
+        },
+        {
+          "slot": "H",
+          "num": 148,
+          "id": "analytic",
+          "name": "Analytic"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 34
+    },
+    {
       "num": 475,
       "id": "gallade",
       "name": "Gallade",
@@ -7476,6 +7905,104 @@
       ],
       "heightM": null,
       "weightKg": 0.3
+    },
+    {
+      "num": 485,
+      "id": "heatran",
+      "name": "Heatran",
+      "baseSpecies": "Heatran",
+      "forme": null,
+      "types": [
+        "Fire",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 90,
+        "def": 106,
+        "spa": 130,
+        "spd": 106,
+        "spe": 77
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 18,
+          "id": "flashfire",
+          "name": "Flash Fire"
+        },
+        {
+          "slot": "H",
+          "num": 49,
+          "id": "flamebody",
+          "name": "Flame Body"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 430
+    },
+    {
+      "num": 485,
+      "id": "heatranmega",
+      "name": "Heatran-Mega",
+      "baseSpecies": "Heatran",
+      "forme": "Mega",
+      "types": [
+        "Fire",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 120,
+        "def": 106,
+        "spa": 175,
+        "spd": 141,
+        "spe": 67
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 18,
+          "id": "flashfire",
+          "name": "Flash Fire"
+        },
+        {
+          "slot": "H",
+          "num": 49,
+          "id": "flamebody",
+          "name": "Flame Body"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 570
+    },
+    {
+      "num": 486,
+      "id": "regigigas",
+      "name": "Regigigas",
+      "baseSpecies": "Regigigas",
+      "forme": null,
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 110,
+        "atk": 160,
+        "def": 110,
+        "spa": 80,
+        "spd": 110,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 112,
+          "id": "slowstart",
+          "name": "Slow Start"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 420
     },
     {
       "num": 497,
@@ -8768,6 +9295,34 @@
       "weightKg": 260
     },
     {
+      "num": 615,
+      "id": "cryogonal",
+      "name": "Cryogonal",
+      "baseSpecies": "Cryogonal",
+      "forme": null,
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spa": 95,
+        "spd": 135,
+        "spe": 105
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 26,
+          "id": "levitate",
+          "name": "Levitate"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 148
+    },
+    {
       "num": 618,
       "id": "stunfisk",
       "name": "Stunfisk",
@@ -8982,6 +9537,93 @@
       ],
       "heightM": null,
       "weightKg": 46
+    },
+    {
+      "num": 638,
+      "id": "cobalion",
+      "name": "Cobalion",
+      "baseSpecies": "Cobalion",
+      "forme": null,
+      "types": [
+        "Steel",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 90,
+        "def": 129,
+        "spa": 90,
+        "spd": 72,
+        "spe": 108
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 154,
+          "id": "justified",
+          "name": "Justified"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 250
+    },
+    {
+      "num": 639,
+      "id": "terrakion",
+      "name": "Terrakion",
+      "baseSpecies": "Terrakion",
+      "forme": null,
+      "types": [
+        "Rock",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 129,
+        "def": 90,
+        "spa": 72,
+        "spd": 90,
+        "spe": 108
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 154,
+          "id": "justified",
+          "name": "Justified"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 260
+    },
+    {
+      "num": 640,
+      "id": "virizion",
+      "name": "Virizion",
+      "baseSpecies": "Virizion",
+      "forme": null,
+      "types": [
+        "Grass",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 90,
+        "def": 72,
+        "spa": 90,
+        "spd": 129,
+        "spe": 108
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 154,
+          "id": "justified",
+          "name": "Justified"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 200
     },
     {
       "num": 652,
@@ -14298,6 +14940,62 @@
       "weightKg": 50
     },
     {
+      "num": 894,
+      "id": "regieleki",
+      "name": "Regieleki",
+      "baseSpecies": "Regieleki",
+      "forme": null,
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 50,
+        "spa": 100,
+        "spd": 50,
+        "spe": 200
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 262,
+          "id": "transistor",
+          "name": "Transistor"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 145
+    },
+    {
+      "num": 895,
+      "id": "regidrago",
+      "name": "Regidrago",
+      "baseSpecies": "Regidrago",
+      "forme": null,
+      "types": [
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 200,
+        "atk": 100,
+        "def": 50,
+        "spa": 100,
+        "spd": 50,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 263,
+          "id": "dragonsmaw",
+          "name": "Dragon's Maw"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 200
+    },
+    {
       "num": 899,
       "id": "wyrdeer",
       "name": "Wyrdeer",
@@ -15159,6 +15857,47 @@
       "weightKg": 61
     },
     {
+      "num": 945,
+      "id": "grafaiai",
+      "name": "Grafaiai",
+      "baseSpecies": "Grafaiai",
+      "forme": null,
+      "types": [
+        "Poison",
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 63,
+        "atk": 95,
+        "def": 65,
+        "spa": 80,
+        "spd": 72,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 84,
+          "id": "unburden",
+          "name": "Unburden"
+        },
+        {
+          "slot": "1",
+          "num": 143,
+          "id": "poisontouch",
+          "name": "Poison Touch"
+        },
+        {
+          "slot": "H",
+          "num": 158,
+          "id": "prankster",
+          "name": "Prankster"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 27.2
+    },
+    {
       "num": 952,
       "id": "scovillain",
       "name": "Scovillain",
@@ -15514,6 +16253,297 @@
       ],
       "heightM": null,
       "weightKg": 15
+    },
+    {
+      "num": 973,
+      "id": "flamigo",
+      "name": "Flamigo",
+      "baseSpecies": "Flamigo",
+      "forme": null,
+      "types": [
+        "Flying",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 82,
+        "atk": 115,
+        "def": 74,
+        "spa": 75,
+        "spd": 64,
+        "spe": 90
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 113,
+          "id": "scrappy",
+          "name": "Scrappy"
+        },
+        {
+          "slot": "1",
+          "num": 77,
+          "id": "tangledfeet",
+          "name": "Tangled Feet"
+        },
+        {
+          "slot": "H",
+          "num": 294,
+          "id": "costar",
+          "name": "Costar"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 37
+    },
+    {
+      "num": 977,
+      "id": "dondozo",
+      "name": "Dondozo",
+      "baseSpecies": "Dondozo",
+      "forme": null,
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 150,
+        "atk": 100,
+        "def": 115,
+        "spa": 65,
+        "spd": 65,
+        "spe": 35
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 109,
+          "id": "unaware",
+          "name": "Unaware"
+        },
+        {
+          "slot": "1",
+          "num": 12,
+          "id": "oblivious",
+          "name": "Oblivious"
+        },
+        {
+          "slot": "H",
+          "num": 41,
+          "id": "waterveil",
+          "name": "Water Veil"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 220
+    },
+    {
+      "num": 978,
+      "id": "tatsugiri",
+      "name": "Tatsugiri",
+      "baseSpecies": "Tatsugiri",
+      "forme": null,
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 50,
+        "def": 60,
+        "spa": 120,
+        "spd": 95,
+        "spe": 82
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 279,
+          "id": "commander",
+          "name": "Commander"
+        },
+        {
+          "slot": "H",
+          "num": 114,
+          "id": "stormdrain",
+          "name": "Storm Drain"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 8
+    },
+    {
+      "num": 978,
+      "id": "tatsugiricurlymega",
+      "name": "Tatsugiri-Curly-Mega",
+      "baseSpecies": "Tatsugiri",
+      "forme": "Curly-Mega",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 65,
+        "def": 90,
+        "spa": 135,
+        "spd": 125,
+        "spe": 92
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 279,
+          "id": "commander",
+          "name": "Commander"
+        },
+        {
+          "slot": "H",
+          "num": 114,
+          "id": "stormdrain",
+          "name": "Storm Drain"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 8
+    },
+    {
+      "num": 978,
+      "id": "tatsugiridroopy",
+      "name": "Tatsugiri-Droopy",
+      "baseSpecies": "Tatsugiri",
+      "forme": "Droopy",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 50,
+        "def": 60,
+        "spa": 120,
+        "spd": 95,
+        "spe": 82
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 279,
+          "id": "commander",
+          "name": "Commander"
+        },
+        {
+          "slot": "H",
+          "num": 114,
+          "id": "stormdrain",
+          "name": "Storm Drain"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 8
+    },
+    {
+      "num": 978,
+      "id": "tatsugiridroopymega",
+      "name": "Tatsugiri-Droopy-Mega",
+      "baseSpecies": "Tatsugiri",
+      "forme": "Droopy-Mega",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 65,
+        "def": 90,
+        "spa": 135,
+        "spd": 125,
+        "spe": 92
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 279,
+          "id": "commander",
+          "name": "Commander"
+        },
+        {
+          "slot": "H",
+          "num": 114,
+          "id": "stormdrain",
+          "name": "Storm Drain"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 8
+    },
+    {
+      "num": 978,
+      "id": "tatsugiristretchy",
+      "name": "Tatsugiri-Stretchy",
+      "baseSpecies": "Tatsugiri",
+      "forme": "Stretchy",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 50,
+        "def": 60,
+        "spa": 120,
+        "spd": 95,
+        "spe": 82
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 279,
+          "id": "commander",
+          "name": "Commander"
+        },
+        {
+          "slot": "H",
+          "num": 114,
+          "id": "stormdrain",
+          "name": "Storm Drain"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 8
+    },
+    {
+      "num": 978,
+      "id": "tatsugiristretchymega",
+      "name": "Tatsugiri-Stretchy-Mega",
+      "baseSpecies": "Tatsugiri",
+      "forme": "Stretchy-Mega",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 65,
+        "def": 90,
+        "spa": 135,
+        "spd": 125,
+        "spe": 92
+      },
+      "abilities": [
+        {
+          "slot": "0",
+          "num": 279,
+          "id": "commander",
+          "name": "Commander"
+        },
+        {
+          "slot": "H",
+          "num": 114,
+          "id": "stormdrain",
+          "name": "Storm Drain"
+        }
+      ],
+      "heightM": null,
+      "weightKg": 8
     },
     {
       "num": 979,
@@ -33804,6 +34834,42 @@
       "willCrit": false
     },
     {
+      "accuracy": true,
+      "basePower": 0,
+      "breaksProtect": false,
+      "callbackKeys": [
+        "onHit"
+      ],
+      "category": "Status",
+      "critRatio": 1,
+      "desc": "The user's type changes to match the original type of the move in its first move slot. Fails if the user cannot change its type, or if the type is one of the user's current types.",
+      "flags": {
+        "metronome": 1,
+        "snatch": 1
+      },
+      "forceSwitch": false,
+      "id": "conversion",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": true,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Conversion",
+      "noPpBoosts": false,
+      "num": 160,
+      "pp": 30,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "Changes user's type to match its first move.",
+      "target": "self",
+      "type": "Normal",
+      "willCrit": false
+    },
+    {
       "accuracy": 100,
       "basePower": 80,
       "breaksProtect": false,
@@ -34321,6 +35387,42 @@
       "type": "Normal",
       "willCrit": false,
       "championsPp": 16
+    },
+    {
+      "accuracy": true,
+      "basePower": 0,
+      "breaksProtect": false,
+      "callbackKeys": [
+        "onHit"
+      ],
+      "category": "Status",
+      "critRatio": 1,
+      "desc": "The user's type changes to match a type that resists or is immune to the type of the last move used by the target, but not either of its current types. The determined type of the move is used rather than the original type. Fails if the target has not made a move, if the user cannot change its type, or if this move would only be able to select one of the user's current types.",
+      "flags": {
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "forceSwitch": false,
+      "id": "conversion2",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": true,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Conversion 2",
+      "noPpBoosts": false,
+      "num": 176,
+      "pp": 30,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "Changes user's type to resist target's last move.",
+      "target": "normal",
+      "type": "Normal",
+      "willCrit": false
     },
     {
       "accuracy": 100,
@@ -38870,6 +39972,91 @@
       "shortDesc": "Changes user's type by terrain (default Normal).",
       "target": "self",
       "type": "Normal",
+      "willCrit": false
+    },
+    {
+      "accuracy": 100,
+      "basePower": 95,
+      "breaksProtect": false,
+      "callbackKeys": [],
+      "category": "Special",
+      "critRatio": 1,
+      "desc": "Has a 50% chance to lower the target's Special Defense by 1 stage.",
+      "flags": {
+        "metronome": 1,
+        "mirror": 1,
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "lusterpurge",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Luster Purge",
+      "noPpBoosts": false,
+      "num": 295,
+      "pp": 5,
+      "priority": 0,
+      "secondaries": [
+        {
+          "boosts": {
+            "spd": -1
+          },
+          "chance": 50
+        }
+      ],
+      "shortDesc": "50% chance to lower the target's Sp. Def by 1.",
+      "target": "normal",
+      "type": "Psychic",
+      "willCrit": false
+    },
+    {
+      "accuracy": 100,
+      "basePower": 95,
+      "breaksProtect": false,
+      "callbackKeys": [],
+      "category": "Special",
+      "critRatio": 1,
+      "desc": "Has a 50% chance to lower the target's Special Attack by 1 stage.",
+      "flags": {
+        "bullet": 1,
+        "metronome": 1,
+        "mirror": 1,
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "mistball",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Mist Ball",
+      "noPpBoosts": false,
+      "num": 296,
+      "pp": 5,
+      "priority": 0,
+      "secondaries": [
+        {
+          "boosts": {
+            "spa": -1
+          },
+          "chance": 50
+        }
+      ],
+      "shortDesc": "50% chance to lower the target's Sp. Atk by 1.",
+      "target": "normal",
+      "type": "Psychic",
       "willCrit": false
     },
     {
@@ -44977,6 +46164,80 @@
       "type": "Normal",
       "willCrit": false,
       "championsPp": 12
+    },
+    {
+      "accuracy": 100,
+      "basePower": 0,
+      "breaksProtect": false,
+      "callbackKeys": [
+        "basePowerCallback"
+      ],
+      "category": "Physical",
+      "critRatio": 1,
+      "desc": "Power is equal to 120 * (target's current HP / target's maximum HP), rounded half down, but not less than 1.",
+      "flags": {
+        "contact": 1,
+        "metronome": 1,
+        "mirror": 1,
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "crushgrip",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Crush Grip",
+      "noPpBoosts": false,
+      "num": 462,
+      "pp": 5,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "More power the more HP the target has left.",
+      "target": "normal",
+      "type": "Normal",
+      "willCrit": false
+    },
+    {
+      "accuracy": 75,
+      "basePower": 100,
+      "breaksProtect": false,
+      "callbackKeys": [],
+      "category": "Special",
+      "critRatio": 1,
+      "desc": "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Shed Tail, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Mortal Spin, Rapid Spin, or Substitute successfully. This effect is not stackable or reset by using this or another binding move.",
+      "flags": {
+        "metronome": 1,
+        "mirror": 1,
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "magmastorm",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Magma Storm",
+      "noPpBoosts": false,
+      "num": 463,
+      "pp": 5,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "Traps and damages the target for 4-5 turns.",
+      "target": "normal",
+      "type": "Fire",
+      "volatileStatus": "partiallytrapped",
+      "willCrit": false
     },
     {
       "accuracy": 100,
@@ -53302,6 +54563,77 @@
       "championsPp": 12
     },
     {
+      "accuracy": 90,
+      "basePower": 80,
+      "breaksProtect": false,
+      "callbackKeys": [],
+      "category": "Special",
+      "critRatio": 1,
+      "desc": "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Shed Tail, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Mortal Spin, Rapid Spin, or Substitute successfully. This effect is not stackable or reset by using this or another binding move.",
+      "flags": {
+        "mirror": 1,
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "thundercage",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Thunder Cage",
+      "noPpBoosts": false,
+      "num": 819,
+      "pp": 15,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "Traps and damages the target for 4-5 turns.",
+      "target": "normal",
+      "type": "Electric",
+      "volatileStatus": "partiallytrapped",
+      "willCrit": false
+    },
+    {
+      "accuracy": 100,
+      "basePower": 150,
+      "breaksProtect": false,
+      "callbackKeys": [
+        "basePowerCallback"
+      ],
+      "category": "Special",
+      "critRatio": 1,
+      "desc": "Power is equal to (user's current HP * 150 / user's maximum HP), rounded down, but not less than 1.",
+      "flags": {
+        "mirror": 1,
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "dragonenergy",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Dragon Energy",
+      "noPpBoosts": false,
+      "num": 820,
+      "pp": 5,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "Less power as user's HP decreases. Hits foe(s).",
+      "target": "allAdjacentFoes",
+      "type": "Dragon",
+      "willCrit": false
+    },
+    {
       "accuracy": 100,
       "basePower": 80,
       "breaksProtect": false,
@@ -54045,6 +55377,41 @@
     },
     {
       "accuracy": 100,
+      "basePower": 80,
+      "breaksProtect": false,
+      "callbackKeys": [
+        "onAfterMoveSecondarySelf"
+      ],
+      "category": "Physical",
+      "critRatio": 1,
+      "desc": "If an ally Tatsugiri has activated its Commander Ability, this move raises the user's Attack by 1 stage if the Tatsugiri is Curly Form, Defense by 1 stage if Droopy Form, or Speed by 1 stage if Stretchy Form. The effect happens even if the Tatsugiri that activated the effect has since fainted.",
+      "flags": {
+        "protect": 1
+      },
+      "forceSwitch": false,
+      "id": "orderup",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": false,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Order Up",
+      "noPpBoosts": false,
+      "num": 856,
+      "pp": 10,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "Curly|Droopy|Stretchy eaten: +1 Atk|Def|Spe.",
+      "target": "normal",
+      "type": "Dragon",
+      "willCrit": false
+    },
+    {
+      "accuracy": 100,
       "basePower": 60,
       "breaksProtect": false,
       "callbackKeys": [],
@@ -54352,6 +55719,39 @@
       "shortDesc": "Poisons foes, frees user from hazards/bind/leech.",
       "target": "allAdjacentFoes",
       "type": "Poison",
+      "willCrit": false
+    },
+    {
+      "accuracy": 100,
+      "basePower": 0,
+      "breaksProtect": false,
+      "callbackKeys": [
+        "onHit"
+      ],
+      "category": "Status",
+      "critRatio": 1,
+      "desc": "The user and its ally's Abilities change to match the target's Ability. Does not change Ability if the user's or its ally's is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, Zero to Hero, or already matches the target. Fails if both the user and its ally's Ability already matches the target, or if the target's Ability is As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Trace, Wonder Guard, Zen Mode, or Zero to Hero.",
+      "flags": {},
+      "forceSwitch": false,
+      "id": "doodle",
+      "ignoreAbility": false,
+      "ignoreDefensive": false,
+      "ignoreEvasion": false,
+      "ignoreImmunity": true,
+      "ignoreNegativeOffensive": false,
+      "ignoreOffensive": false,
+      "ignorePositiveDefensive": false,
+      "multiAccuracy": false,
+      "multihit": null,
+      "name": "Doodle",
+      "noPpBoosts": false,
+      "num": 867,
+      "pp": 10,
+      "priority": 0,
+      "secondaries": null,
+      "shortDesc": "User and ally's Abilities become target's Ability.",
+      "target": "adjacentFoe",
+      "type": "Normal",
       "willCrit": false
     },
     {
